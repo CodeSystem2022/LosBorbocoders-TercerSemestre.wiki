@@ -29,7 +29,7 @@ El repositorio abarca el desarrollo de código en los siguientes lenguajes y tec
 
 <h5>To Do</h5>
 
-<p>En la columna "To Do", listamos todas las tareas pendientes que deben abordarse durante el proyecto. Estas tareas se derivan del Product Backlog, que es una lista priorizada de elementos de trabajo definidos en colaboración con el cliente o el profesor del curso.</p>
+<p>En la columna "To Do", listamos todas las tareas pendientes que deben abordarse durante el proyecto. Estas tareas se derivan del Product Backlog, que es una lista priorizada de elementos de trabajo definidos en colaboración con el "cliente".</p>
 
 <p>Cada tarea en la columna "To Do" se representa mediante un issue en GitHub, que contiene información relevante sobre la tarea, como una descripción detallada, criterios de aceptación y asignación a un miembro del equipo.</p>
 
@@ -61,9 +61,9 @@ El repositorio abarca el desarrollo de código en los siguientes lenguajes y tec
 ![image](https://github.com/CodeSystem2022/LosBorbocoders-TercerSemestre/assets/80652770/137db610-a7e2-4c64-b5d7-9342f3156fd8)
 
 
-<h4>Assigned</h4>
+<h4>Assignees</h4>
 
-<p>La función "assigned" se refiere a la asignación de un issue o una tarea específica a un colaborador del proyecto.Cuando un issue está asignado a alguien, esa persona es notificada de su asignación y se le considera responsable de abordar y resolver el problema. Esto ayuda a organizar y distribuir las tareas entre los miembros del equipo y facilita el seguimiento del progreso del proyecto.</p>
+<p>La función "assignees" se refiere a la asignación de un issue o una tarea específica a un colaborador del proyecto.Cuando un issue está asignado a alguien, esa persona es notificada de su asignación y se le considera responsable de abordar y resolver el problema. Esto ayuda a organizar y distribuir las tareas entre los miembros del equipo y facilita el seguimiento del progreso del proyecto.</p>
 
 ![image](https://github.com/CodeSystem2022/LosBorbocoders_ProyectoFinal/assets/80652770/40df7ea6-f963-4ea1-8632-d5569e108e70)
 
