@@ -102,7 +102,7 @@ El estado de un issue o pull request puede ser representado por diferentes etiqu
 <h4>Comentario</h4>
 <p>Los comentarios en las issues permiten a los colaboradores del proyecto a compartir sus opiniones, sugerencias, soluciones o cualquier otra información relevante relacionada con el problema en cuestión</p>
 
- ![image](https://github.com/CodeSystem2022/LosBorbocoders_ProyectoFinal/assets/80652770/a913861d-0236-4cc2-a89a-a5116a0d785f)
+![image](https://github.com/CodeSystem2022/LosBorbocoders-TercerSemestre/assets/80652770/49c7b7ad-1df6-4313-bd01-080b714d4e09)
 
 
 
