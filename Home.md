@@ -114,8 +114,9 @@ El estado de un issue o pull request puede ser representado por diferentes etiqu
 <p>- <b>Daily Stand-up</b>: Realizamos reuniones diarias de seguimiento, donde cada miembro del equipo comparte su progreso, menciona cualquier impedimento y coordina las tareas restantes.</p>
 <p>- <b>Sprint Review</b>: Al final de cada sprint, llevamos a cabo una revisión para demostrar el trabajo completado al cliente o profesor y recibir retroalimentación.</p>
 <p>- <b>Scrum Master</b>: Hemos designado a un miembro del equipo como Scrum Master, quien es responsable de facilitar el proceso Scrum, coordinar reuniones y resolver impedimentos.</p>
+
  ![image](https://github.com/CodeSystem2022/LosBorbocoders-TercerSemestre/assets/80652770/0ce8ce2d-29ac-4737-900e-3f7907c56970)
 
 
 
-![photo1686102158](https://github.com/CodeSystem2022/LosBorbocoders-TercerSemestre/assets/95186593/8bb9f52f-2b75-4abc-8ba5-6fa8173ee153)
+ ![photo1686102158](https://github.com/CodeSystem2022/LosBorbocoders-TercerSemestre/assets/95186593/8bb9f52f-2b75-4abc-8ba5-6fa8173ee153)
