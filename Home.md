@@ -8,8 +8,18 @@ El principal objetivo de este repositorio es el aprendizaje de recursos útiles 
 
 El repositorio abarca el desarrollo de código en los siguientes lenguajes y tecnologías:
 * **Java:** Un lenguaje robusto y orientado a objetos, ampliamente utilizado en el desarrollo de software.
+
+ ![image](https://github.com/CodeSystem2022/LosBorbocoders-TercerSemestre/assets/80652770/52572ecc-697d-4cd9-9052-34dc481386fe)
+
+
 * **JavaScript:** Un lenguaje ampliamente utilizado para el desarrollo de aplicaciones web interactivas y dinámicas.
+
+ ![image](https://github.com/CodeSystem2022/LosBorbocoders-TercerSemestre/assets/80652770/e77284bc-6f2e-4f73-89ba-e1e8ed74ee7e)
+
 * **Python:** Un lenguaje interpretado de alto nivel, conocido por su simplicidad y legibilidad.
+
+ ![image](https://github.com/CodeSystem2022/LosBorbocoders-TercerSemestre/assets/80652770/cbbec8aa-9d25-45cb-9b76-23a7dce33a67)
+
 
 ## Team
 
